@@ -1,0 +1,11 @@
+# UCI HAR / local dataset (large; keep out of Git)
+data/*.csv
+
+# Python cache (bytecode; recreated on import)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
